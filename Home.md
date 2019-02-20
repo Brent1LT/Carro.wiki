@@ -8,20 +8,21 @@ Column            | Data Type | Details                         |
 | `password_digest` | string    | not null                       |
 | `session_token`   | string    | not null, unique, indexed      |
 | `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       | `credit card hash`| string    | unique
+| `updated_at`      | datetime  | not null                       | 
+|`credit card hash`| string    | unique
 
 
 ## Listings
 
 Column            | Data Type | Details                         |
 |-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |                   |
+| `id`              | integer   | not null, primary key, indexed |                  
 | `description`     | string    | not null                      |
 | `features`        | string    | not null                       |
 | `guidelines `     | string    |                               |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-| `user_id`         | integer   | not null, indexed, foreign key
+| `user_id`         | integer   | not null, indexed, foreign key|
 |
 | `trips_counter`   | integer   | not null
 |
