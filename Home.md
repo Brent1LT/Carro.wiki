@@ -41,7 +41,7 @@ Column              | Data Type | Details                        |
 | `listing_id`      | integer   | not null, foreign key.         |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-| `user_id`.        | integer   | not null
+| `user_id`         | integer   | not null
 
 + `author_id` refers to `users` `id`
 + `listing_id` refers to `listings` `id`
