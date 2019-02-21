@@ -55,7 +55,7 @@ Column              | Data Type | Details                        |
 | `model`           | string    | not null                       |
 | `year`            | integer   | not null                       |
 | `mpg`             | integer   | not null                       |
-| `fuel`            | float     | not null, unique, indexed      |
+| `fuel`            | integer     | not null      |
 | `num_of_doors`    | integer   | not null                       |
 | `num_of_seats`    | integer   | not null                       | 
 | `listing_id`      | integer   | not null, foreign_key          |
