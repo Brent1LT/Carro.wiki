@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     listings: {
@@ -94,3 +95,4 @@
   },
   session: { currentUserId: 6 }
 }
+```
