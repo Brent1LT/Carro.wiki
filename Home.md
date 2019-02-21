@@ -23,13 +23,9 @@ Column            | Data Type | Details                         |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key|
-|
-| `trips_counter`   | integer   | not null
-|
-| `price`           | integer   | not null
-|
-| `car`             | string    | not null, indexed
-|
+| `trips_counter`   | integer   | not null                      |
+| `price`           | integer   | not null                      |
+| `car`             | string    | not null, indexed             |
 
 
 ## Reviews
