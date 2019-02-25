@@ -1,4 +1,4 @@
-1. Host On Heroku (1 Day)
+1. ### Host On Heroku (1 Day)
 2. New account creation, login, and guest/demo login (1-2 days)
   * User Auth
   * Demo Login to test features of site
