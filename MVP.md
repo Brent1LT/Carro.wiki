@@ -15,5 +15,5 @@
 6. # Listings/Car search (by location) (2 days)
     * ### All users can search listings for specific results
     * ### Location map
-    * Additional styling and bug fixes
+    * ### Additional styling and bug fixes
 7. # Production README (0.5 - 1.0 day)
