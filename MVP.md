@@ -1,7 +1,7 @@
 1. # Host On Heroku (1 Day)
 2. # New account creation, login, and guest/demo login (1-2 days)
     * ### User Auth
-    * ###Demo Login to test features of site
+    * ### Demo Login to test features of site
     * ### Restrictions if not logged in (reviews, book a listing)
 3. # Listings Features (2 days)
     * ### Users can create, read, update, and delete listings
