@@ -1,6 +1,6 @@
-## Routes
-++ `/` - Home
-++ `/login` - Log in page
+## Routes  
+++ `/` - Home  
+++ `/login` - Log in page  
 ++ `/signup` - Sign up page
 ++ `/listings` - Rental Listings
 ++ `/cars` - list of all cars and locations
