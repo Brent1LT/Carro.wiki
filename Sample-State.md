@@ -8,7 +8,7 @@
         guidelines: "no eating in the car plz",
         userId: 2,
         tripsCounter: 12,
-        price: "$57 a day",
+        price: 57,
         carId: 2
       },
       2: {
@@ -17,7 +17,7 @@
         guidelines: "be a fool in the city",
         userId: 1,
         tripsCounter: 1975,
-        price: "$45 a day",
+        price: 45,
         carId: 1
       },
       3: {
@@ -26,7 +26,7 @@
         guidelines: "make sure you set the flux capacitor right",
         userId: 6,
         tripsCounter: 3,
-        price: "$100 a day",
+        price: 100,
         carId: 5
       }
     },
