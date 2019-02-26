@@ -30,7 +30,6 @@
 ### Reviews
 
 * `GET /api/:listing_id/reviews`- Obtains all reviews for a given listings
-* `GET /api/reviews/:id`- Obtains a specific review
 * `POST /api/reviews`- Post a new review
 * `PATCH /api/reviews/:id`- Edit a review
 * `DELETE /api/reviews`- Removes a review
