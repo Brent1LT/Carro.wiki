@@ -3,8 +3,6 @@
 * `/login` - Log in page  
 * `/signup` - Sign up page
 * `/listings` - Rental Listings
-* `/cars` - list of all cars and locations
-  * links to listings show
 * `/cars/:carId/edit` - edit car info
 * `/listings/:listingsId` - Listings show
   * remove listing option
