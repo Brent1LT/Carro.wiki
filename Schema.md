@@ -62,7 +62,6 @@ Column              | Data Type | Details                        |
 | `transmission`    | boolean   | not null                       |
 | `trim`            | string    |                                |
 | `description`     | text      | not null                       |
-| `license_plate`   | string    | not null                       |
 | `listing_id`      | integer   | not null, foreign_key          |
 
 + `listing_id` refers to `listings` `id`
