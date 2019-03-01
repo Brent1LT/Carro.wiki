@@ -22,7 +22,7 @@ Column              | Data Type | Details                        |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `trips_counter`   | integer   | not null                       |
+| `trip_counter`   | integer   | not null                       |
 | `price`           | integer   | not null                       |
 | `car_id`          | integer   | not null, unique, indexed      |
 | `extras`          | text      |                                |
