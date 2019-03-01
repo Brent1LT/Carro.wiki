@@ -56,7 +56,7 @@ Column              | Data Type | Details                        |
 | `model`           | string    | not null                       |
 | `year`            | integer   | not null                       |
 | `mpg`             | integer   | not null                       |
-| `fuel`            | boolean   | not null                       |
+| `gas`             | boolean   | not null                       |
 | `num_of_doors`    | integer   | not null                       |
 | `num_of_seats`    | integer   | not null                       | 
 | `transmission`    | boolean   | not null                       |
