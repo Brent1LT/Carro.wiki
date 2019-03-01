@@ -22,7 +22,7 @@ Column              | Data Type | Details                        |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `trip_counter`   | integer   | not null                       |
+| `trip_counter`    | integer   | not null                       |
 | `price`           | integer   | not null                       |
 | `car_id`          | integer   | not null, unique, indexed      |
 | `extras`          | text      |                                |
@@ -53,11 +53,11 @@ Column              | Data Type | Details                        |
 Column              | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `make`            | integer   | not null, indexed              |
+| `make`            | string    | not null, indexed              |
 | `model`           | string    | not null                       |
 | `year`            | integer   | not null                       |
 | `mpg`             | integer   | not null                       |
-| `fuel`            | integer   | not null                       |
+| `fuel`            | boolean   | not null                       |
 | `num_of_doors`    | integer   | not null                       |
 | `num_of_seats`    | integer   | not null                       | 
 | `vin`             | string    | not null                       |
