@@ -25,7 +25,8 @@
 
 ### Cars
 
-* `GET /api/cars`- List of all cars 
+* `POST /api/cars`- create a car
+* `DELETE /api/cars`- remove a car 
 
 ### Reviews
 
