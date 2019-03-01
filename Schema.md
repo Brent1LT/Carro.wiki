@@ -24,7 +24,6 @@ Column              | Data Type | Details                        |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `trip_counter`    | integer   | not null                       |
 | `price`           | integer   | not null                       |
-| `car_id`          | integer   | not null, unique, indexed      |
 | `extras`          | text      |                                |
 | `location`        | string    | not null                       |
                     
