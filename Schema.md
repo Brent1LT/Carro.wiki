@@ -86,3 +86,18 @@ Column              | Data Type | Details                        |
 | `updated_at`      | datetime  | not null                       | 
 
 + `user_id` refers to `users` `id`
+
+## Rentals
+
+Column              | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`         | integer   | not null, indexed              |
+| `listing_id`      | integer   | not null                       |
+| `start_time`      | datetime  | not null                       |
+| `end_time`        | datetime  | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       | 
+
++ `user_id` refers to `users` `id`
++ `listing_id` refers to `listing` `id`
