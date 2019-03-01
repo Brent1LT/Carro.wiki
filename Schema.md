@@ -18,14 +18,16 @@ Column              | Data Type | Details                        |
 Column              | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |                  
-| `description`     | text      | not null                       |
-| `guidelines `     | string    |                                |
+| `guidelines `     | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `trips_counter`   | integer   | not null                       |
 | `price`           | integer   | not null                       |
 | `car_id`          | integer   | not null, unique, indexed      |
+| `extras`          | text      |                                |
+| `location`        | string    | not null                       |
+                    
 
 + `user_id` refers to `users` `id`
 + `car_id` refers to `cars` `id`
@@ -55,9 +57,14 @@ Column              | Data Type | Details                        |
 | `model`           | string    | not null                       |
 | `year`            | integer   | not null                       |
 | `mpg`             | integer   | not null                       |
-| `fuel`            | integer     | not null      |
+| `fuel`            | integer   | not null                       |
 | `num_of_doors`    | integer   | not null                       |
 | `num_of_seats`    | integer   | not null                       | 
+| `vin`             | string    | not null                       |
+| `transmission`    | boolean   | not null                       |
+| `trim`            | string    |                                |
+| `description`     | text      | not null                       |
+| `license_plate`   | string    | not null                       |
 | `listing_id`      | integer   | not null, foreign_key          |
 
 + `listing_id` refers to `listings` `id`
