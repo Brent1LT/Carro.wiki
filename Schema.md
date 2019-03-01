@@ -60,7 +60,6 @@ Column              | Data Type | Details                        |
 | `fuel`            | boolean   | not null                       |
 | `num_of_doors`    | integer   | not null                       |
 | `num_of_seats`    | integer   | not null                       | 
-| `vin`             | string    | not null                       |
 | `transmission`    | boolean   | not null                       |
 | `trim`            | string    |                                |
 | `description`     | text      | not null                       |
