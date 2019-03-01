@@ -63,6 +63,7 @@ Column              | Data Type | Details                        |
 | `trim`            | string    |                                |
 | `description`     | text      | not null                       |
 | `listing_id`      | integer   | not null, foreign_key          |
+| `user_id`         | integer   | not null, foreign_key          |
 
 + `listing_id` refers to `listings` `id`
 ## FAQS
